@@ -1,0 +1,23 @@
+# Credentials and environment settings
+.env
+.env.*
+!.env.example
+.my.cnf
+.mylogin.cnf
+*.pem
+*.key
+
+# Private and temporary development files
+private/
+local/
+*.log
+*.bak
+*.dump
+__pycache__/
+.venv/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
